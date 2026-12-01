@@ -1,0 +1,223 @@
+{
+  "cat_breakfast": {
+    "title": "🍳 ቁርስ (Breakfast)",
+    "items": {
+      "senber_half": {
+        "name": "ሠንበር 1/2",
+        "price": 650
+      },
+      "senber_quarter": {
+        "name": "ሠንበር 1/4",
+        "price": 400
+      },
+      "dulet": {
+        "name": "ዱለት",
+        "price": 370
+      },
+      "special_dulet": {
+        "name": "ስፔሻል ዱለት",
+        "price": 420
+      },
+      "enkulal_firfir": {
+        "name": "እንቁላል ፍርፍር",
+        "price": 250
+      },
+      "enkulal_besiga": {
+        "name": "እንቁላል በስጋ",
+        "price": 370
+      },
+      "be_enkulal_sils": {
+        "name": "በእንቁላል ስልስ",
+        "price": 300
+      },
+      "special_chechebsa": {
+        "name": "ስፔሻል ጨጨብሳ",
+        "price": 320
+      },
+      "chechebsa": {
+        "name": "ጨጨብሳ",
+        "price": 270
+      },
+      "timatim_sils": {
+        "name": "ቲማቲም ስልስ",
+        "price": 250
+      },
+      "firfir": {
+        "name": "ፍርፍር",
+        "price": 220
+      },
+      "yekurs_combo": {
+        "name": "የቁርስ combo",
+        "price": 460
+      },
+      "ruz_tibs_be_enkulal": {
+        "name": "ሩዝ ጥብስ በእንቁላል",
+        "price": 320
+      }
+    }
+  },
+  "cat_fasting": {
+    "title": "🥗 የጾም (Fasting)",
+    "items": {
+      "tegabino": {
+        "name": "ተጋቢኖ",
+        "price": 320
+      },
+      "shiro": {
+        "name": "ሽሮ",
+        "price": 260
+      },
+      "shiro_shifnfn": {
+        "name": "ሽሮ ሽፍንፍን",
+        "price": 280
+      },
+      "gomen": {
+        "name": "ጎመን",
+        "price": 260
+      },
+      "dirkosh": {
+        "name": "ድርቆሽ",
+        "price": 270
+      },
+      "timatim": {
+        "name": "ቲማቲም",
+        "price": 220
+      },
+      "soya_tibs": {
+        "name": "ሶያ ጥብስ",
+        "price": 260
+      },
+      "dinich_tibs_firfir": {
+        "name": "ድንች ጥብስ ፍርፍር",
+        "price": 280
+      },
+      "ruz_tibs_atkilt": {
+        "name": "ሩዝ ጥብስ በአትክልት",
+        "price": 270
+      },
+      "ruz_tibs_soya": {
+        "name": "ሩዝ ጥብስ በሶያ",
+        "price": 300
+      },
+      "pasta_besigo": {
+        "name": "ፖስታ በስጎ",
+        "price": 240
+      },
+      "pasta_be_atkilt": {
+        "name": "ፖስታ በአትክልት",
+        "price": 270
+      },
+      "pasta_besoya": {
+        "name": "ፖስታ በሶያ",
+        "price": 300
+      }
+    }
+  },
+  "cat_nonfasting": {
+    "title": "🥩 የፍስክ (Non-Fasting)",
+    "items": {
+      "tibs": {
+        "name": "ጥብስ",
+        "price": 380
+      },
+      "minchet": {
+        "name": "ምንቸት",
+        "price": 350
+      },
+      "banatu": {
+        "name": "ባናቱ",
+        "price": 430
+      },
+      "tibs_firfir": {
+        "name": "ጥብስ ፍርፍር",
+        "price": 350
+      },
+      "bozena": {
+        "name": "ቦዘና",
+        "price": 350
+      },
+      "gomen_besiga": {
+        "name": "ጎመን በስጋ",
+        "price": 370
+      },
+      "ruz_tibs_besiga": {
+        "name": "ሩዝ ጥብስ በስጋ",
+        "price": 370
+      },
+      "dirkosh_besiga": {
+        "name": "ድርቆሽ በስጋ",
+        "price": 420
+      },
+      "pasta_besiga": {
+        "name": "ፓስታ በስጋ",
+        "price": 330
+      },
+      "shiro_bekibe": {
+        "name": "ሽሮ በቅቤ",
+        "price": 300
+      },
+      "dirkosh_bekibe": {
+        "name": "ድርቆሽ በቅቤ",
+        "price": 330
+      }
+    }
+  },
+  "cat_agelgil": {
+    "title": "🧺 አገልግል (Agelgil)",
+    "items": {
+      "agelgil_full": {
+        "name": "የፍስክ ሙሉ (Full)",
+        "price": 850
+      },
+      "agelgil_half": {
+        "name": "የፍስክ ግማሽ (Half)",
+        "price": 500
+      }
+    }
+  },
+  "cat_drinks": {
+    "title": "🥤 መጠጦች (Drinks)",
+    "items": {
+      "water_2l": {
+        "name": "ውሀ Water 2L",
+        "price": 70
+      },
+      "water_1l": {
+        "name": "ውሀ Water 1L",
+        "price": 60
+      },
+      "water_half": {
+        "name": "ውሀ Water 1/2",
+        "price": 50
+      },
+      "softdrink": {
+        "name": "ለስላሳ Softdrink",
+        "price": 80
+      },
+      "single": {
+        "name": "ሲንግል Single",
+        "price": 60
+      },
+      "beer": {
+        "name": "ቢራ Beer",
+        "price": 120
+      },
+      "special_beer": {
+        "name": "ስፔሻል ቢራ Special Beer",
+        "price": 130
+      },
+      "ariki": {
+        "name": "አረቄ Ariki",
+        "price": 70
+      },
+      "coffee": {
+        "name": "ቡና Coffee",
+        "price": 50
+      },
+      "tea": {
+        "name": "ሻይ Tea",
+        "price": 40
+      }
+    }
+  }
+}
